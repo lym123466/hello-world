@@ -1,1 +1,1 @@
-Hello from the terminal lab
+Hello from RHEL terminalHello from the terminal lab
